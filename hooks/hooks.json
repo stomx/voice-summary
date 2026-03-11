@@ -1,0 +1,16 @@
+{
+  "description": "Summarize and speak last Claude response using Supertonic TTS",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/jaymon/Work/utilities/say-summary-plugin/.venv/bin/python /Users/jaymon/Work/utilities/say-summary-plugin/scripts/say-summary.py",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

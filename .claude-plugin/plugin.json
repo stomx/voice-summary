@@ -1,0 +1,7 @@
+{
+  "name": "voice-summary",
+  "version": "1.0.0",
+  "description": "Speak Claude's response summary with Supertonic TTS (natural AI voices)",
+  "author": "jaymon",
+  "setup": "bash ${CLAUDE_PLUGIN_ROOT}/scripts/setup.sh"
+}
